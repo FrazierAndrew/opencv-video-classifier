@@ -1,0 +1,12 @@
+.venv/
+models/
+captures/
+logs/
+calibration*.json
+__pycache__/
+*.pyc
+.DS_Store
+
+# personal notes, not part of the project
+DRONE_CODE_WALKTHROUGH.md
+vscode-hotkeys-cheatsheet.md
